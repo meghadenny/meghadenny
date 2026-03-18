@@ -24,6 +24,7 @@ Here are some of the key projects I have worked on, focusing on data preparation
 
 ### 3. Business Performance Dashboards 
 * **Description:** Created metrics-driven reports forecasting future needs, tracking recruitment stats, and visualizing attrition. Designed dashboards to improve digital transformation and decision-making.
+* **Repo**: [meghadenny/plant-co-performance-analysis](https://github.com/meghadenny/plant-co-performance-analysis)
 
 ## 🎓 Education & Certifications
 
