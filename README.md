@@ -16,7 +16,8 @@ Here are some of the key projects I have worked on, focusing on data preparation
 
 ### 1. Spotify Top Songs Trend Analysis 
 * **Description:** Conducted data preparation and trend analysis on top Spotify songs to uncover listening patterns and metrics.
-* **Tools Used:** Power BI, SQL, Python[.
+* **Tools Used:** Power BI, SQL, Python.
+* **Repo**: [meghadenny/spotify-top-song-analysis](https://github.com/meghadenny/spotify-top-song-analysis/tree/main)
 
 ### 2. League of Legends Game Outcome Prediction 
 * **Description:** Developed a predictive model to forecast game outcomes for League of Legends based on player statistics and match data.
